@@ -167,7 +167,7 @@
 <body>
   <div class="strip">
     <div class="page">
-      <div class="meta label"><span id="dateline">Fall Edition</span><span class="hide-sm">Autumn Edition</span><span class="hide-sm">Leaves: mostly down</span></div>
+      <div class="meta label"><span id="dateline">Winter Edition</span><span class="hide-sm">Winter Edition</span><span class="hide-sm">Leaves: all down</span></div>
       <a class="cta" href="app.html"><span>Start calling<span class="long"> today</span></span> &rarr;</a>
     </div>
   </div>
@@ -355,7 +355,7 @@
     // today's date in the dateline
     try {
       document.getElementById('dateline').textContent = new Date().toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' });
-    } catch (e) { /* keep "Fall Edition" */ }
+    } catch (e) { /* keep "Winter Edition" */ }
     // start the ad (muted, so browsers allow it) once at least half of it is on screen; the controls turn the sound on
     (function () {
       const v = document.getElementById('adVideo');
