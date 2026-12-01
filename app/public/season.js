@@ -106,7 +106,11 @@
         '<path d="M-2 -42 H2 M-27 -44 L-33 -48 M27 -44 L33 -48" stroke="#141210" stroke-width="2.5"/>' +
         '<path d="M-22 -40 L-16 -36 M7 -40 L13 -36" stroke="#ffffff" stroke-width="2" stroke-linecap="round" opacity=".7"/>';
     } else if (season === "winter") {
-      s += '<path d="M-26 -52 C-26 -78 26 -78 26 -52 Z" fill="#e63946"/><rect x="-28" y="-56" width="56" height="9" rx="4" fill="#ffffff"/><circle cx="0" cy="-78" r="7" fill="#ffffff"/>' +
+      // Santa hat (matches the home page owl) and a scarf
+      s += '<path d="M-26 -58 C-22 -82 -4 -100 18 -104 C32 -106 42 -98 46 -86 C36 -92 26 -88 24 -78 C22 -70 25 -62 27 -58 Z" fill="#c8202f"/>' +
+        '<path d="M-10 -66 C-4 -84 8 -96 22 -100" stroke="#9e1622" stroke-width="3" fill="none" stroke-linecap="round" opacity=".6"/>' +
+        '<rect x="-31" y="-64" width="62" height="12" rx="6" fill="#ffffff" stroke="#d9dee4" stroke-width="1.5"/>' +
+        '<circle cx="46" cy="-84" r="7.5" fill="#ffffff" stroke="#d9dee4" stroke-width="1.5"/>' +
         '<path d="M-24 -14 C-10 -6 10 -6 24 -14 L24 -4 C10 4 -10 4 -24 -4 Z" fill="#e63946"/><path d="M12 -4 L18 26 L8 24 Z" fill="#c62f3b"/><path d="M-16 -10 V-2 M-6 -8 V0 M6 -8 V0 M16 -10 V-2" stroke="#ffffff" stroke-width="2"/>';
     } else if (season === "spring") {
       let fl = "";
@@ -126,7 +130,7 @@
   function svg(season) {
     const sky = season === "summer" ? '<circle cx="372" cy="58" r="30" fill="#ffd54f"/><circle cx="372" cy="58" r="40" fill="none" stroke="#ffd54f" stroke-width="3" stroke-dasharray="6 9"/>' : "";
     const label = { fall: "an autumn tree with a few last leaves and an owl in reading glasses reading Call Back notes on a laptop",
-      winter: "a snowy tree with an owl in a knit hat and scarf", spring: "a blossoming tree with an owl wearing a flower",
+      winter: "a snowy tree with an owl in a Santa hat and scarf", spring: "a blossoming tree with an owl wearing a flower",
       summer: "a full green summer tree with an owl in sunglasses, swim trunks and a pool float" }[season];
     return '<svg viewBox="0 0 420 640" role="img" aria-label="Seasonal decoration: ' + label + '">' + sky + ground(season) +
       '<path d="M176 610 C186 540 190 470 192 410 C193 380 196 350 202 320 L222 320 C226 352 230 400 236 460 C242 530 252 580 270 610 Z" fill="#2a211b"/>' +

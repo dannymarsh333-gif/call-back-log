@@ -217,13 +217,15 @@
 
       <figure class="tree">
         <svg viewBox="0 0 420 640" role="img" aria-labelledby="treeTitle">
-          <title id="treeTitle">A nearly bare autumn tree with an owl in reading glasses and a Santa hat on a branch, reading a laptop that says Call Back, above a pile of fallen leaves</title>
-          <!-- ground and leaf pile -->
-          <path d="M0 600 Q210 585 420 600 V640 H0 Z" fill="#e8dcc6"/>
-          <g id="pile"></g>
+          <title id="treeTitle">A bare winter tree with snow on its branches and an owl in reading glasses and a Santa hat on a branch, reading a laptop that says Call Back, above snowy ground</title>
+          <!-- snowy ground -->
+          <path d="M0 596 Q210 570 420 596 V640 H0 Z" fill="#ffffff"/>
+          <path d="M0 596 Q210 570 420 596" stroke="#d9e3ee" stroke-width="2" fill="none"/>
+          <path d="M0 606 Q210 590 420 606" stroke="#e6edf4" stroke-width="3" fill="none"/>
           <!-- trunk -->
           <path d="M176 610 C186 540 190 470 192 410 C193 380 196 350 202 320 L222 320 C226 352 230 400 236 460 C242 530 252 580 270 610 Z" fill="#2a211b"/>
           <path d="M200 600 C204 520 206 450 207 380" stroke="#4a3a2e" stroke-width="3" fill="none" stroke-linecap="round"/>
+          <path d="M140 614 C170 594 196 590 224 592 C252 590 280 596 306 614 Z" fill="#ffffff" stroke="#d9e3ee" stroke-width="2"/>
           <!-- branches -->
           <g fill="none" stroke="#2a211b" stroke-linecap="round">
             <path d="M204 340 C170 290 130 250 70 210" stroke-width="16"/>
@@ -237,18 +239,24 @@
             <path d="M282 316 C300 340 330 352 366 352" stroke-width="6"/>
             <path d="M96 150 L86 128 M96 170 L118 150 M168 100 L156 80 M168 120 L186 98 M224 110 L214 84 M288 70 L304 56 M362 190 L376 170 M362 210 L346 192 M22 192 L10 196 M366 352 L384 360" stroke-width="3"/>
           </g>
-          <!-- the last few leaves holding on -->
-          <g>
-            <path d="M0 0 C6 -10 16 -10 20 0 C16 10 6 10 0 0 Z" transform="translate(84 126) rotate(-30)" fill="#e2672d"/>
-            <path d="M0 0 C6 -10 16 -10 20 0 C16 10 6 10 0 0 Z" transform="translate(180 96) rotate(40)" fill="#d99a1e"/>
-            <path d="M0 0 C6 -10 16 -10 20 0 C16 10 6 10 0 0 Z" transform="translate(302 54) rotate(-10)" fill="#b5481f"/>
-            <path d="M0 0 C6 -10 16 -10 20 0 C16 10 6 10 0 0 Z" transform="translate(344 190) rotate(70)" fill="#e2672d"/>
-            <path d="M0 0 C6 -10 16 -10 20 0 C16 10 6 10 0 0 Z" transform="translate(382 362) rotate(20)" fill="#d99a1e"/>
+          <!-- snow resting on the branches -->
+          <g fill="none" stroke="#ffffff" stroke-linecap="round">
+            <path d="M204 340 C170 290 130 250 70 210" transform="translate(0 -9.0)" stroke-width="7.2" stroke-dasharray="40 14"/>
+            <path d="M120 248 C100 220 92 190 96 150" transform="translate(0 -5.0)" stroke-width="3.6" stroke-dasharray="40 14"/>
+            <path d="M84 222 C60 222 40 210 22 192" transform="translate(0 -4.0)" stroke-width="3" stroke-dasharray="40 14"/>
+            <path d="M210 330 C206 260 210 190 224 110" transform="translate(0 -8.5)" stroke-width="6.8" stroke-dasharray="40 14"/>
+            <path d="M214 230 C186 190 170 150 168 100" transform="translate(0 -5.0)" stroke-width="3.6" stroke-dasharray="40 14"/>
+            <path d="M220 160 C240 120 262 90 288 70" transform="translate(0 -4.5)" stroke-width="3.1" stroke-dasharray="40 14"/>
+            <path d="M218 360 C262 330 310 300 400 282" transform="translate(0 -8.5)" stroke-width="6.8" stroke-dasharray="40 14"/>
+            <path d="M330 296 C350 260 360 226 362 190" transform="translate(0 -4.5)" stroke-width="3.1" stroke-dasharray="40 14"/>
+            <path d="M282 316 C300 340 330 352 366 352" transform="translate(0 -4.0)" stroke-width="3" stroke-dasharray="40 14"/>
           </g>
-          <!-- falling leaves -->
-          <path class="falling" d="M0 0 C6 -10 16 -10 20 0 C16 10 6 10 0 0 Z" transform="translate(110 160)" fill="#e2672d"/>
-          <path class="falling f2" d="M0 0 C6 -10 16 -10 20 0 C16 10 6 10 0 0 Z" transform="translate(300 120)" fill="#d99a1e"/>
-          <path class="falling f3" d="M0 0 C6 -10 16 -10 20 0 C16 10 6 10 0 0 Z" transform="translate(240 80)" fill="#b5481f"/>
+          <!-- falling snow -->
+          <circle class="falling" cx="110" cy="160" r="5" fill="#ffffff" stroke="#c9d6e3" stroke-width="1"/>
+          <circle class="falling f2" cx="300" cy="120" r="4" fill="#ffffff" stroke="#c9d6e3" stroke-width="1"/>
+          <circle class="falling f3" cx="240" cy="80" r="6" fill="#ffffff" stroke="#c9d6e3" stroke-width="1"/>
+          <circle class="falling f2" cx="60" cy="60" r="4" fill="#ffffff" stroke="#c9d6e3" stroke-width="1"/>
+          <circle class="falling f3" cx="380" cy="200" r="5" fill="#ffffff" stroke="#c9d6e3" stroke-width="1"/>
           <!-- the owl, perched on the right branch -->
           <g transform="translate(300 250)">
             <path d="M-30 6 C-36 -30 -22 -58 0 -60 C22 -58 36 -30 30 6 C26 30 14 44 0 46 C-14 44 -26 30 -30 6 Z" fill="#6e4f33"/>
@@ -384,20 +392,6 @@
       new IntersectionObserver((list, obs) => {
         if (list.some((x) => x.isIntersecting)) { const p = v.play(); if (p && p.catch) p.catch(() => {}); obs.disconnect(); }
       }, { threshold: 0.5 }).observe(v);
-    })();
-    // the leaf pile under the tree: the same pile every visit
-    (function () {
-      let seed = 7;
-      const r = () => { seed = (seed * 16807) % 2147483647; return seed / 2147483647; };
-      const colors = ['#e2672d', '#d99a1e', '#b5481f', '#8c4a22', '#e8a33a'];
-      const leaf = 'M0 0 C6 -10 16 -10 20 0 C16 10 6 10 0 0 Z';
-      let out = '';
-      for (let i = 0; i < 70; i++) {
-        const x = 60 + r() * 330, spread = 1 - Math.abs(x - 225) / 200;
-        const y = 604 - r() * 26 * Math.max(0.2, spread);
-        out += '<path d="' + leaf + '" transform="translate(' + x.toFixed(1) + ' ' + y.toFixed(1) + ') rotate(' + Math.round(r() * 360) + ') scale(' + (0.7 + r() * 0.5).toFixed(2) + ')" fill="' + colors[i % colors.length] + '"/>';
-      }
-      document.getElementById('pile').innerHTML = out;
     })();
   </script>
 </body>
